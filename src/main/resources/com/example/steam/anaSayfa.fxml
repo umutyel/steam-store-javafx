@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity"  minHeight="-Infinity" minWidth="-Infinity" prefHeight="650.0" prefWidth="900.0" stylesheets="@style.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.steam.anaSayfa">
+   <top>
+      <HBox alignment="CENTER_LEFT" prefHeight="60.0" spacing="20.0" styleClass="ustMenu" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets left="25.0" right="25.0" />
+         </padding>
+         <children>
+            <Button fx:id="btnMagaza" mnemonicParsing="false" styleClass="menuButon" text="MAĞAZA" />
+            <Button fx:id="btnKutuphane" mnemonicParsing="false" styleClass="menuButon" text="KÜTÜPHANE" />
+            <Button fx:id="btnIstekListesi" mnemonicParsing="false" styleClass="menuButon" text="İSTEK LİSTESİ" />
+            <Pane HBox.hgrow="ALWAYS" />
+            <Button fx:id="btnSepet" mnemonicParsing="false" styleClass="menuButon" text="SEPET" />
+            <Button fx:id="btnBakiye" mnemonicParsing="false" styleClass="menuButon" text="BAKİYE" />
+            <Label fx:id="hesapLabel" style="-fx-text-fill: #66c0f4; -fx-font-weight: bold;" text="Umut" />
+         </children>
+      </HBox>
+   </top>
+   <center>
+      <ScrollPane fitToWidth="true" prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <content>
+            <VBox alignment="TOP_CENTER" spacing="20.0">
+               <padding>
+                  <Insets bottom="25.0" left="25.0" right="25.0" top="25.0" />
+               </padding>
+               <children>
+                  <HBox fx:id="bannerAlani" alignment="CENTER_LEFT" maxWidth="Infinity" spacing="25.0" style="-fx-background-color: #16202d; -fx-background-radius: 6; -fx-padding: 15;">
+                     <children>
+                        <ImageView fx:id="bannerResim" fitHeight="220.0" pickOnBounds="true" preserveRatio="true" />
+                        <VBox alignment="CENTER" spacing="12.0" HBox.hgrow="ALWAYS">
+                           <children>
+                              <Label fx:id="bannerOyunAdi" style="-fx-text-fill: white; -fx-font-size: 24px; -fx-font-weight: bold;" text="Anomaly Agent" textAlignment="CENTER" wrapText="true" />
+                              <Label fx:id="bannerOyunAciklamasi" style="-fx-text-fill: #acb2b8; -fx-font-size: 13px;" text="" textAlignment="CENTER" wrapText="true" />
+                              <Button fx:id="btnBannerOyunaGit" mnemonicParsing="false" styleClass="satinAlButon" text="OYUNA GİT" />
+                           </children>
+                        </VBox>
+                     </children>
+                  </HBox>
+                  <FlowPane fx:id="oyunListesiPane" alignment="CENTER" hgap="25.0" prefHeight="200.0" prefWidth="200.0" vgap="25.0" />
+               </children>
+            </VBox>
+         </content>
+      </ScrollPane>
+   </center>
+</BorderPane>

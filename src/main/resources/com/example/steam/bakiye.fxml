@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane prefHeight="650.0" prefWidth="900.0" stylesheets="@style.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.steam.bakiye">
+    <children>
+        <BorderPane prefHeight="650.0" prefWidth="900.0">
+            <top>
+                <HBox alignment="CENTER_LEFT" prefHeight="60.0" spacing="20.0" styleClass="ustMenu" BorderPane.alignment="CENTER">
+                    <padding>
+                        <Insets left="25.0" right="25.0" />
+                    </padding>
+                    <children>
+                        <Button fx:id="btnMagaza" mnemonicParsing="false" styleClass="menuButon" text="MAĞAZA" />
+                        <Button fx:id="btnKutuphane" mnemonicParsing="false" styleClass="menuButon" text="KÜTÜPHANE" />
+                        <Button fx:id="btnIstekListesi" mnemonicParsing="false" styleClass="menuButon" text="İSTEK LİSTESİ" />
+                        <Pane HBox.hgrow="ALWAYS" />
+                        <Button fx:id="btnSepet" mnemonicParsing="false" styleClass="menuButon" text="SEPET" />
+                        <Button fx:id="btnBakiye" mnemonicParsing="false" styleClass="menuButon" text="BAKİYE" />
+                        <Label fx:id="hesapLabel" style="-fx-text-fill: #66c0f4; -fx-font-weight: bold;" text="Umut" />
+                    </children>
+                </HBox>
+            </top>
+            <center>
+                <VBox alignment="CENTER" spacing="20.0" BorderPane.alignment="CENTER">
+                    <children>
+                        <Label fx:id="toplamBakiyeLabel" style="-fx-text-fill: #ffffff; -fx-font-size: 26px; -fx-font-weight: bold;" text="Toplam Bakiye: 0 TL" />
+                        <TextField fx:id="txtMiktar" maxWidth="250.0" promptText="Eklenecek Tutar (TL)" styleClass="steamInput" />
+                        <Button fx:id="btnParaEkle" mnemonicParsing="false" styleClass="satinAlButon" text="PARA EKLE" />
+                        <Label fx:id="bakiyeDurumLabel" style="-fx-text-fill: #66c0f4; -fx-font-size: 13px;" text="" />
+                    </children>
+                </VBox>
+            </center>
+        </BorderPane>
+
+        <!-- KART BİLGİLERİ POP-UP EKRANI (BAŞLANGIÇTA GİZLİ) -->
+        <StackPane fx:id="odemeKatmani" styleClass="karartmaArkaPlan" visible="false">
+            <children>
+                <VBox alignment="CENTER_LEFT" maxHeight="360.0" maxWidth="380.0" spacing="12.0" styleClass="popupKutu">
+                    <children>
+                        <Label style="-fx-text-fill: #ffffff; -fx-font-size: 18px; -fx-font-weight: bold;" text="Ödeme Bilgileri" />
+                        <Label style="-fx-text-fill: #8f98a0; -fx-font-size: 12px;" text="Devam etmek için tüm kart bilgilerini doldurun." />
+
+                        <TextField fx:id="txtKartSahibi" promptText="Kart Üzerindeki Ad Soyad" styleClass="steamInput" />
+                        <TextField fx:id="txtKartNo" promptText="Kart Numarası (16 Hane)" styleClass="steamInput" />
+
+                        <HBox spacing="10.0">
+                            <children>
+                                <TextField fx:id="txtSonKullanma" promptText="AA/YY" styleClass="steamInput" HBox.hgrow="ALWAYS" />
+                                <TextField fx:id="txtCvv" promptText="CVV" styleClass="steamInput" HBox.hgrow="ALWAYS" />
+                            </children>
+                        </HBox>
+
+                        <Label fx:id="odemeHataLabel" style="-fx-text-fill: #ff6b6b; -fx-font-size: 12px;" text="" />
+
+                        <HBox alignment="CENTER_RIGHT" spacing="10.0">
+                            <children>
+                                <Button fx:id="btnOdemeIptal" mnemonicParsing="false" styleClass="iptalButon" text="İPTAL" />
+                                <Button fx:id="btnOdemeOnayla" mnemonicParsing="false" styleClass="satinAlButon" text="ONAYLA" />
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+            </children>
+        </StackPane>
+
+        <!-- 5 SANİYELİK İŞLEM YAPILIYOR MİNİ EKRANI (BAŞLANGIÇTA GİZLİ) -->
+        <StackPane fx:id="islemKatmani" styleClass="karartmaArkaPlan" visible="false">
+            <children>
+                <VBox alignment="CENTER" maxHeight="160.0" maxWidth="340.0" spacing="15.0" styleClass="popupKutu">
+                    <children>
+                        <Label style="-fx-text-fill: #66c0f4; -fx-font-size: 17px; -fx-font-weight: bold;" text="İşleminiz yapılıyor..." />
+                        <Label style="-fx-text-fill: #c7d5e0; -fx-font-size: 13px;" text="Lütfen pencereyi kapatmayın." />
+                    </children>
+                </VBox>
+            </children>
+        </StackPane>
+    </children>
+</StackPane>

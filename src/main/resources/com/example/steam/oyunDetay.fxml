@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="650.0" prefWidth="900.0" stylesheets="@style.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.steam.oyunDetay">
+            <top>
+                <HBox alignment="CENTER_LEFT" prefHeight="60.0" spacing="20.0" styleClass="ustMenu" BorderPane.alignment="CENTER">
+                    <padding>
+                        <Insets left="25.0" right="25.0" />
+                    </padding>
+                    <children>
+                        <Button fx:id="btnMagaza" mnemonicParsing="false" styleClass="menuButon" text="MAĞAZA" />
+                        <Button fx:id="btnKutuphane" mnemonicParsing="false" styleClass="menuButon" text="KÜTÜPHANE" />
+                        <Button fx:id="btnIstekListesi" mnemonicParsing="false" styleClass="menuButon" text="İSTEK LİSTESİ" />
+                        <Pane HBox.hgrow="ALWAYS" />
+                        <Button fx:id="btnSepet" mnemonicParsing="false" styleClass="menuButon" text="SEPET" />
+                        <Button fx:id="btnBakiye" mnemonicParsing="false" styleClass="menuButon" text="BAKİYE" />
+                        <Label fx:id="hesapLabel" style="-fx-text-fill: #66c0f4; -fx-font-weight: bold;" text="Umut" />
+                    </children>
+                </HBox>
+            </top>
+            <center>
+                <HBox alignment="CENTER" spacing="40.0" BorderPane.alignment="CENTER">
+                    <padding>
+                        <Insets bottom="40.0" left="50.0" right="50.0" top="40.0" />
+                    </padding>
+                    <children>
+                        <ImageView fx:id="detayResim" fitHeight="350.0" fitWidth="250.0" pickOnBounds="true" preserveRatio="false" />
+                        <VBox alignment="CENTER_LEFT" maxWidth="550.0" spacing="20.0">
+                            <children>
+                                <Label fx:id="oyunAdiLabel" styleClass="detayBaslik" text="Oyun Adı" wrapText="true" />
+                                <Label fx:id="aciklamaLabel" styleClass="detayAciklama" text="Oyun açıklaması buraya gelecek." wrapText="true" />
+                                <HBox alignment="CENTER_LEFT" spacing="10.0" styleClass="satinAlmaKutusu">
+                                    <children>
+                                        <Label fx:id="fiyatLabel" minWidth="-Infinity" styleClass="detayFiyat" text="0 TL" />
+                                        <Pane HBox.hgrow="ALWAYS" />
+                                        <Button fx:id="btnIstekEkle" minWidth="-Infinity" mnemonicParsing="false" styleClass="iptalButon" text="İSTEK LİSTESİNE EKLE" />
+                                        <Button fx:id="btnSepeteEkle" minWidth="-Infinity" mnemonicParsing="false" styleClass="iptalButon" text="SEPETE EKLE" />
+                                        <Button fx:id="btnSatinAl" minWidth="-Infinity" mnemonicParsing="false" styleClass="satinAlButon" text="SATIN AL" />
+                                    </children>
+                                </HBox>
+                                <Label fx:id="satinAlmaDurumLabel" style="-fx-text-fill: #ff6b6b; -fx-font-size: 13px;" text="" />
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+            </center>
+        </BorderPane>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="650.0" prefWidth="900.0" stylesheets="@style.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.steam.giris">
+    <top>
+        <HBox alignment="CENTER_LEFT" prefHeight="60.0" spacing="20.0" styleClass="ustMenu" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets left="25.0" right="25.0" />
+            </padding>
+            <children>
+                <Label style="-fx-text-fill: #c7d5e0; -fx-font-size: 16px; -fx-font-weight: bold;" text="STEAM" />
+            </children>
+        </HBox>
+    </top>
+    <center>
+        <VBox alignment="CENTER" BorderPane.alignment="CENTER">
+            <children>
+                <VBox alignment="CENTER_LEFT" maxWidth="380.0" spacing="14.0" styleClass="popupKutu">
+                    <children>
+                        <Label style="-fx-text-fill: #ffffff; -fx-font-size: 24px; -fx-font-weight: bold;" text="GİRİŞ YAP" />
+                        <Label style="-fx-text-fill: #acb2b8; -fx-font-size: 13px;" text="Hesabınıza giriş yapmak için bilgilerinizi girin." wrapText="true" />
+
+                        <Label style="-fx-text-fill: #c7d5e0; -fx-font-size: 12px; -fx-font-weight: bold;" text="KULLANICI ADI" />
+                        <TextField fx:id="txtKullaniciAdi" promptText="Kullanıcı adınızı girin" styleClass="steamInput" />
+
+                        <Label style="-fx-text-fill: #c7d5e0; -fx-font-size: 12px; -fx-font-weight: bold;" text="ŞİFRE" />
+                        <PasswordField fx:id="txtSifre" promptText="Şifrenizi girin" styleClass="steamInput" />
+
+                        <Label fx:id="durumLabel" style="-fx-text-fill: #ff6b6b; -fx-font-size: 12px;" text="" wrapText="true" />
+
+                        <Button fx:id="btnGirisYap" maxWidth="Infinity" mnemonicParsing="false" styleClass="satinAlButon" text="GİRİŞ YAP" />
+
+                        <HBox alignment="CENTER" spacing="8.0">
+                            <children>
+                                <Label style="-fx-text-fill: #8f98a0; -fx-font-size: 12px;" text="Hesabın yok mu?" />
+                                <Button fx:id="btnKayitEkraninaGit" mnemonicParsing="false" styleClass="iptalButon" text="KAYIT OL" />
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+            </children>
+        </VBox>
+    </center>
+</BorderPane>

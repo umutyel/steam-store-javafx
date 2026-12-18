@@ -1,0 +1,158 @@
+.root {
+    -fx-background-color: #1b2838;
+}
+
+.ustMenu {
+    -fx-background-color: #171a21;
+    -fx-border-color: #2a475e;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.menuButon {
+    -fx-background-color: transparent;
+    -fx-text-fill: #c7d5e0;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.menuButon:hover {
+    -fx-text-fill: #66c0f4;
+}
+
+#hesapLabel {
+    -fx-text-fill: #66c0f4;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-color: #2a475e;
+    -fx-padding: 6px 14px;
+    -fx-background-radius: 4px;
+}
+
+.scroll-pane, .scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical {
+    -fx-background-color: #171a21;
+    -fx-pref-width: 10px;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #2a475e;
+    -fx-background-radius: 5px;
+}
+
+.scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #66c0f4;
+}
+
+.detayBaslik {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.detayAciklama {
+    -fx-text-fill: #acb2b8;
+    -fx-font-size: 14px;
+}
+
+.satinAlmaKutusu {
+    -fx-background-color: #16202d;
+    -fx-padding: 15px 20px;
+    -fx-background-radius: 6px;
+}
+
+.detayFiyat {
+    -fx-text-fill: #c7d5e0;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.satinAlButon {
+    -fx-background-color: #5c7e10;
+    -fx-text-fill: #d2efa9;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 20px;
+    -fx-background-radius: 4px;
+    -fx-cursor: hand;
+}
+
+.satinAlButon:hover {
+    -fx-background-color: #75a114;
+    -fx-text-fill: #ffffff;
+}
+
+.kutuphaneSolPanel {
+    -fx-background-color: #171a21;
+    -fx-border-color: #2a475e;
+    -fx-border-width: 0 1px 0 0;
+}
+
+.kutuphaneBaslik {
+    -fx-text-fill: #66c0f4;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.kutuphaneListe {
+    -fx-background-color: transparent;
+    -fx-control-inner-background: #171a21;
+}
+
+.kutuphaneListe .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #c7d5e0;
+    -fx-font-size: 13px;
+    -fx-padding: 8px 10px;
+    -fx-cursor: hand;
+}
+
+.kutuphaneListe .list-cell:filled:hover {
+    -fx-background-color: #2a475e;
+    -fx-text-fill: #ffffff;
+}
+
+.kutuphaneListe .list-cell:filled:selected {
+    -fx-background-color: #66c0f4;
+    -fx-text-fill: #171a21;
+    -fx-font-weight: bold;
+}
+.karartmaArkaPlan {
+    -fx-background-color: rgba(0, 0, 0, 0.75);
+}
+
+.popupKutu {
+    -fx-background-color: #1b2838;
+    -fx-border-color: #66c0f4;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 25px;
+}
+
+.steamInput {
+    -fx-background-color: #2a475e;
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #8f98a0;
+    -fx-background-radius: 4px;
+    -fx-padding: 8px 12px;
+    -fx-font-size: 13px;
+}
+
+.iptalButon {
+    -fx-background-color: #2a475e;
+    -fx-text-fill: #c7d5e0;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 18px;
+    -fx-background-radius: 4px;
+    -fx-cursor: hand;
+}
+
+.iptalButon:hover {
+    -fx-background-color: #3d6382;
+    -fx-text-fill: #ffffff;
+}

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="650.0" prefWidth="900.0" stylesheets="@style.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.steam.kutuphane">
+    <top>
+        <HBox alignment="CENTER_LEFT" prefHeight="60.0" spacing="20.0" styleClass="ustMenu" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets left="25.0" right="25.0" />
+            </padding>
+            <children>
+                <Button fx:id="btnMagaza" mnemonicParsing="false" styleClass="menuButon" text="MAĞAZA" />
+                <Button fx:id="btnKutuphane" mnemonicParsing="false" styleClass="menuButon" text="KÜTÜPHANE" />
+                <Button fx:id="btnIstekListesi" mnemonicParsing="false" styleClass="menuButon" text="İSTEK LİSTESİ" />
+                <Pane HBox.hgrow="ALWAYS" />
+                <Button fx:id="btnSepet" mnemonicParsing="false" styleClass="menuButon" text="SEPET" />
+                <Button fx:id="btnBakiye" mnemonicParsing="false" styleClass="menuButon" text="BAKİYE" />
+                <Label fx:id="hesapLabel" style="-fx-text-fill: #66c0f4; -fx-font-weight: bold;" text="Umut" />
+            </children>
+        </HBox>
+    </top>
+   <left>
+      <VBox prefHeight="200.0" prefWidth="240.0" spacing="20.0" styleClass="kutuphaneSolPanel" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+         </padding>
+         <children>
+            <Label styleClass="kutuphaneBaslik" text="OYUNLARIM" />
+            <ListView fx:id="kutuphaneListesi" prefHeight="200.0" prefWidth="200.0" styleClass="kutuphaneListe" VBox.vgrow="ALWAYS" />
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0" spacing="20.0" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets bottom="40.0" left="40.0" right="40.0" top="40.0" />
+         </padding>
+         <children>
+            <ImageView fx:id="seciliResim" fitHeight="310.0" fitWidth="220.0" pickOnBounds="true" preserveRatio="true" />
+            <Label fx:id="seciliOyunAdi" styleClass="detayBaslik" text="Kütüphanenizde henüz oyun yok" />
+            <Button fx:id="btnOyna" mnemonicParsing="false" styleClass="satinAlButon" text="OYNA" />
+             <Label fx:id="durumLabel" styleClass="detayAciklama" wrapText="true" />
+         </children>
+      </VBox>
+   </center>
+</BorderPane>
